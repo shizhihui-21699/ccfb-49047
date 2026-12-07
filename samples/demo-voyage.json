@@ -1,0 +1,315 @@
+{
+  "voyageId": "GA-2026-SHL-031",
+  "vesselName": "海澜号 M/V HAILAN",
+  "voyageRoute": "上海 → 鹿特丹（2026-03 宁波舟山港避难）",
+  "refugePort": "宁波舟山港",
+  "adjuster": "共同海损理算服务 · 演示理算单",
+  "rules": {
+    "commissionRate": 0.02,
+    "interestAnnualRate": 0.07,
+    "daysPerYear": 365,
+    "rateTolerance": 0.0000001,
+    "maxIterations": 100,
+    "midVoyageCargoPolicy": "includeGaDischarged"
+  },
+  "detention": {
+    "start": "2026-03-10",
+    "end": "2026-03-21",
+    "daysOverride": null,
+    "effectiveDays": 11
+  },
+  "losses": [
+    {
+      "id": "L01",
+      "description": "大风浪中船舶稳性不足，船长下令将甲板装载的华鑫钢铁热轧钢材抛海 320 吨",
+      "category": "jettisonCargo",
+      "amount": 480000,
+      "bearer": "cargo",
+      "cargoOwnerId": "C01",
+      "voluntaryForCommonSafety": true,
+      "extraordinary": null,
+      "occurredOn": "2026-03-09",
+      "allowedAmount": null,
+      "note": null
+    },
+    {
+      "id": "L02",
+      "description": "为减轻船重、改善稳性，抛弃船用旧锚链及损坏备件一批",
+      "category": "jettisonShipProperty",
+      "amount": 35000,
+      "bearer": "ship",
+      "cargoOwnerId": null,
+      "voluntaryForCommonSafety": true,
+      "extraordinary": null,
+      "occurredOn": "2026-03-09",
+      "allowedAmount": null,
+      "note": null
+    },
+    {
+      "id": "L03",
+      "description": "L01 抛货致使华鑫钢铁该批到付运费无法收取（运费率约货值 8%）",
+      "category": "lostFreight",
+      "amount": 38400,
+      "bearer": "freight",
+      "cargoOwnerId": null,
+      "voluntaryForCommonSafety": null,
+      "extraordinary": null,
+      "occurredOn": "2026-03-09",
+      "allowedAmount": null,
+      "note": null
+    },
+    {
+      "id": "L10",
+      "description": "宁波舟山港避难：港口费、引航费、拖轮费、停泊/锚地费",
+      "category": "portOfRefugeCharges",
+      "amount": 128000,
+      "bearer": "ship",
+      "cargoOwnerId": null,
+      "voluntaryForCommonSafety": null,
+      "extraordinary": true,
+      "occurredOn": "2026-03-10",
+      "allowedAmount": null,
+      "note": null
+    },
+    {
+      "id": "L11",
+      "description": "为进坞检修船体裂缝，在舟山港卸载货物、入库仓储及修后重装的费用",
+      "category": "cargoHandlingAtRefuge",
+      "amount": 96000,
+      "bearer": "ship",
+      "cargoOwnerId": null,
+      "voluntaryForCommonSafety": null,
+      "extraordinary": true,
+      "occurredOn": "2026-03-12",
+      "allowedAmount": null,
+      "note": null
+    },
+    {
+      "id": "L12",
+      "description": "避难停航期间（03-10 至 03-21）全体船员工资、伙食及给养",
+      "category": "crewWagesAndMaintenance",
+      "amount": 42000,
+      "bearer": "ship",
+      "cargoOwnerId": null,
+      "voluntaryForCommonSafety": null,
+      "extraordinary": true,
+      "occurredOn": "2026-03-21",
+      "allowedAmount": null,
+      "note": null
+    },
+    {
+      "id": "L13",
+      "description": "绕航避难及停航作业额外消耗的燃油、机油与物料",
+      "category": "extraFuelAndStores",
+      "amount": 28000,
+      "bearer": "ship",
+      "cargoOwnerId": null,
+      "voluntaryForCommonSafety": null,
+      "extraordinary": true,
+      "occurredOn": "2026-03-11",
+      "allowedAmount": null,
+      "note": null
+    },
+    {
+      "id": "L14",
+      "description": "舟山船厂对船体裂缝及受损舷侧进行临时修理，使船舶能安全续航",
+      "category": "temporaryRepair",
+      "amount": 150000,
+      "bearer": "ship",
+      "cargoOwnerId": null,
+      "voluntaryForCommonSafety": null,
+      "extraordinary": true,
+      "occurredOn": "2026-03-18",
+      "allowedAmount": null,
+      "note": null
+    },
+    {
+      "id": "L15",
+      "description": "风浪中救助拖轮协助控制船位并拖带至舟山锚地的救助报酬",
+      "category": "salvageReward",
+      "amount": 80000,
+      "bearer": "ship",
+      "cargoOwnerId": null,
+      "voluntaryForCommonSafety": null,
+      "extraordinary": true,
+      "occurredOn": "2026-03-10",
+      "allowedAmount": null,
+      "note": null
+    },
+    {
+      "id": "L20",
+      "description": "船舶常规坞修保养项目（除锈油漆、正常检修），与本次 GA 措施无直接因果",
+      "category": "ordinaryRepair",
+      "amount": 60000,
+      "bearer": "ship",
+      "cargoOwnerId": null,
+      "voluntaryForCommonSafety": null,
+      "extraordinary": null,
+      "occurredOn": null,
+      "allowedAmount": null,
+      "note": null
+    },
+    {
+      "id": "L21",
+      "description": "宁波茶叶 C02 因航程迟延错过销售季的行市下跌损失（间接损失）",
+      "category": "delayLoss",
+      "amount": 25000,
+      "bearer": "cargo",
+      "cargoOwnerId": "C02",
+      "voluntaryForCommonSafety": null,
+      "extraordinary": null,
+      "occurredOn": null,
+      "allowedAmount": null,
+      "note": null
+    },
+    {
+      "id": "L22",
+      "description": "鲜达冷链 C03 冷冻水产因货主自有冷藏箱温控故障变质（货物固有缺陷）",
+      "category": "cargoInherentVice",
+      "amount": 18000,
+      "bearer": "cargo",
+      "cargoOwnerId": "C03",
+      "voluntaryForCommonSafety": null,
+      "extraordinary": null,
+      "occurredOn": null,
+      "allowedAmount": null,
+      "note": null
+    },
+    {
+      "id": "L23",
+      "description": "停航 11 天导致的船舶期租租金/船期损失（间接损失）",
+      "category": "delayLoss",
+      "amount": 300000,
+      "bearer": "ship",
+      "cargoOwnerId": null,
+      "voluntaryForCommonSafety": null,
+      "extraordinary": null,
+      "occurredOn": null,
+      "allowedAmount": null,
+      "note": null
+    }
+  ],
+  "disbursements": [
+    {
+      "id": "D01",
+      "description": "垫付港口/引航/拖轮/停泊费",
+      "kind": "portCharges",
+      "amount": 128000,
+      "paidOn": "2026-03-10",
+      "advancerId": "SHIP",
+      "interestDaysOverride": null,
+      "commissionableOverride": null
+    },
+    {
+      "id": "D02",
+      "description": "垫付货物卸载/仓储/重装费",
+      "kind": "cargoHandling",
+      "amount": 96000,
+      "paidOn": "2026-03-12",
+      "advancerId": "SHIP",
+      "interestDaysOverride": null,
+      "commissionableOverride": null
+    },
+    {
+      "id": "D03",
+      "description": "垫付停航期间船员工资伙食",
+      "kind": "crewWages",
+      "amount": 42000,
+      "paidOn": "2026-03-21",
+      "advancerId": "SHIP",
+      "interestDaysOverride": null,
+      "commissionableOverride": null
+    },
+    {
+      "id": "D04",
+      "description": "垫付额外燃油物料款",
+      "kind": "fuelStores",
+      "amount": 28000,
+      "paidOn": "2026-03-11",
+      "advancerId": "SHIP",
+      "interestDaysOverride": null,
+      "commissionableOverride": null
+    },
+    {
+      "id": "D05",
+      "description": "垫付舟山船厂临时修理费",
+      "kind": "repair",
+      "amount": 150000,
+      "paidOn": "2026-03-18",
+      "advancerId": "SHIP",
+      "interestDaysOverride": null,
+      "commissionableOverride": null
+    },
+    {
+      "id": "D06",
+      "description": "垫付救助拖轮报酬",
+      "kind": "salvage",
+      "amount": 80000,
+      "paidOn": "2026-03-10",
+      "advancerId": "SHIP",
+      "interestDaysOverride": null,
+      "commissionableOverride": null
+    }
+  ],
+  "ship": {
+    "id": "SHIP",
+    "name": "海澜号（船舶）",
+    "actualValueAtVoyageEnd": 9000000
+  },
+  "freight": {
+    "id": "FREIGHT",
+    "name": "承运人到付运费",
+    "grossFreightAtRisk": 1100000,
+    "postGaCompletionCosts": 50000
+  },
+  "cargo": [
+    {
+      "ownerId": "C01",
+      "ownerName": "华鑫钢铁有限公司",
+      "cargoDescription": "热轧钢材（幸存部分抵达目的港）",
+      "value": 1200000,
+      "valueBasis": "destinationNet",
+      "dischargeStatus": "throughToDestination"
+    },
+    {
+      "ownerId": "C02",
+      "ownerName": "宁波茶业进出口公司",
+      "cargoDescription": "盒装茶叶",
+      "value": 600000,
+      "valueBasis": "destinationNet",
+      "dischargeStatus": "throughToDestination"
+    },
+    {
+      "ownerId": "C03",
+      "ownerName": "鲜达冷链物流",
+      "cargoDescription": "冷冻水产",
+      "value": 350000,
+      "valueBasis": "destinationNet",
+      "dischargeStatus": "throughToDestination"
+    },
+    {
+      "ownerId": "C04",
+      "ownerName": "恒泰建材有限公司",
+      "cargoDescription": "建筑建材（舟山港卸下后货主提取）",
+      "value": 420000,
+      "valueBasis": "dischargePortNet",
+      "dischargeStatus": "dischargedForGaAtRefuge"
+    },
+    {
+      "ownerId": "C05",
+      "ownerName": "岛海生鲜合作社",
+      "cargoDescription": "易腐生鲜（舟山港提前售出）",
+      "value": 120000,
+      "valueBasis": "netSaleProceeds",
+      "dischargeStatus": "soldBeforeDestination"
+    },
+    {
+      "ownerId": "C06",
+      "ownerName": "甬江百货贸易",
+      "cargoDescription": "日用百货（事故前宁波港正常交付）",
+      "value": 200000,
+      "valueBasis": "destinationNet",
+      "dischargeStatus": "routineDischargeBeforeCasualty"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>GeneralAverage.Api</RootNamespace>
+    <AssemblyName>GeneralAverage.Api</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GeneralAverage.Core\GeneralAverage.Core.csproj" />
+  </ItemGroup>
+
+</Project>
